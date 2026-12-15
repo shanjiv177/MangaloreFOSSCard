@@ -167,7 +167,7 @@ function App() {
           <p className="text-base font-medium">
             Share on social media with{" "}
             <span className="bg-main px-1 border border-border rounded-sm font-bold">
-              #MangaloreFOSS
+              #MangaloreFOSS2.0
             </span>{" "}
             and{" "}
             <span className="bg-main px-1 border border-border rounded-sm font-bold">

@@ -106,7 +106,7 @@ const BadgeCanvas = ({ name, description, userImage }) => {
           onClick={() => {
             handleDownload();
             const text = encodeURIComponent(
-              "I'm attending the second edition of MangaloreFOSS at @surathkal_nitk on January 16-17 2027. \n Check out my badge for MangaloreFOSS!🚀\n @FOSSMangalore @FOSSUnited \n",
+              "I'm attending MangaloreFOSS 2.0 at @surathkal_nitk on January 16-17 2027. \n Check out my badge for MangaloreFOSS!🚀\n @FOSSMangalore @FOSSUnited \n",
             );
             const url =
               "https://x.com/intent/tweet?text=" +
